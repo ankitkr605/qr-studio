@@ -132,7 +132,7 @@ export default function App() {
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </BrowserRouter>
-          <Analytics />
+          <Analytics mode={import.meta.env.PROD ? 'production' : 'development'} />
         </AuthProvider>
       </ToastProvider>
     </ThemeProvider>
